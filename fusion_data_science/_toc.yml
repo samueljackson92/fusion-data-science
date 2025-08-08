@@ -5,3 +5,4 @@ format: jb-book
 root: home
 chapters:
 - file: pandata-examples
+- file: event-detection
